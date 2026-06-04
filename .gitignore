@@ -1,0 +1,6 @@
+# PlatformIO build output
+.pio/
+
+# macOS
+.DS_Store
+**/.DS_Store
